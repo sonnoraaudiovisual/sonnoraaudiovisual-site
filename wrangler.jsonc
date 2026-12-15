@@ -1,0 +1,13 @@
+{
+  // Configuração para Cloudflare Workers (build: "node build.js", deploy: "npx wrangler deploy")
+  "name": "sonnoraaudiovisual-site",
+  "main": "worker.js",
+  "compatibility_date": "2025-06-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "observability": { "enabled": true }
+}
