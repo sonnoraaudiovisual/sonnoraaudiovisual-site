@@ -1,0 +1,19 @@
+{
+  "titulo": "CAMBEA",
+  "subtitulo": "Campeonato Brasileiro de Envelopamento Automotivo",
+  "local": "",
+  "categoria": "Feiras e competições",
+  "descricao": "Equipamentos e operação técnica para o Campeonato Brasileiro de Envelopamento Automotivo.",
+  "capa": "/img/portfolio/cambea-1.webp",
+  "galeria": [
+    {
+      "imagem": "/img/portfolio/cambea-1.webp"
+    },
+    {
+      "imagem": "/img/portfolio/cambea-2.webp"
+    }
+  ],
+  "video": "",
+  "ordem": 8,
+  "destaque": false
+}

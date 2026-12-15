@@ -1,0 +1,25 @@
+{
+  "titulo": "Disney – Natal Inesquecível",
+  "subtitulo": "Espetáculo",
+  "local": "",
+  "categoria": "Espetáculos",
+  "descricao": "Suporte audiovisual no espetáculo Disney Natal Inesquecível, com telas, iluminação e operação técnica especializada.",
+  "capa": "/img/portfolio/disney-natal-1.webp",
+  "galeria": [
+    {
+      "imagem": "/img/portfolio/disney-natal-1.webp"
+    },
+    {
+      "imagem": "/img/portfolio/disney-natal-2.webp"
+    },
+    {
+      "imagem": "/img/portfolio/disney-natal-3.webp"
+    },
+    {
+      "imagem": "/img/portfolio/disney-natal-4.webp"
+    }
+  ],
+  "video": "",
+  "ordem": 5,
+  "destaque": true
+}

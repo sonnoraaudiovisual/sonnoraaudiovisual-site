@@ -1,0 +1,31 @@
+{
+  "titulo": "BSOP",
+  "subtitulo": "Brazilian Series of Poker",
+  "local": "Diversas edições",
+  "categoria": "Poker",
+  "descricao": "Presentes em diversas edições do BSOP, entregando painéis de LED, TVs, sonorização e suporte técnico do início ao fim de cada etapa.",
+  "capa": "/img/portfolio/bsop-1.webp",
+  "galeria": [
+    {
+      "imagem": "/img/portfolio/bsop-1.webp"
+    },
+    {
+      "imagem": "/img/portfolio/bsop-2.webp"
+    },
+    {
+      "imagem": "/img/portfolio/bsop-3.webp"
+    },
+    {
+      "imagem": "/img/portfolio/bsop-4.webp"
+    },
+    {
+      "imagem": "/img/portfolio/bsop-5.webp"
+    },
+    {
+      "imagem": "/img/portfolio/bsop-6.webp"
+    }
+  ],
+  "video": "",
+  "ordem": 3,
+  "destaque": true
+}

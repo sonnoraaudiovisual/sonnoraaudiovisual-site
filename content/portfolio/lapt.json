@@ -1,0 +1,28 @@
+{
+  "titulo": "LAPT",
+  "subtitulo": "Latin America Poker Tour",
+  "local": "México e Panamá",
+  "categoria": "Poker",
+  "descricao": "Integramos a equipe técnica do LAPT nas etapas do México e do Panamá, com estrutura audiovisual completa para mesas, palco e transmissão de informações ao público.",
+  "capa": "/img/portfolio/lapt-1.webp",
+  "galeria": [
+    {
+      "imagem": "/img/portfolio/lapt-1.webp"
+    },
+    {
+      "imagem": "/img/portfolio/lapt-2.webp"
+    },
+    {
+      "imagem": "/img/portfolio/lapt-3.webp"
+    },
+    {
+      "imagem": "/img/portfolio/lapt-4.webp"
+    },
+    {
+      "imagem": "/img/portfolio/lapt-5.webp"
+    }
+  ],
+  "video": "",
+  "ordem": 1,
+  "destaque": true
+}

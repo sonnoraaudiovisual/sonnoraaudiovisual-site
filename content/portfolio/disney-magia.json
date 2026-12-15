@@ -1,0 +1,22 @@
+{
+  "titulo": "Disney – Magia e Sinfonia",
+  "subtitulo": "Espetáculo",
+  "local": "",
+  "categoria": "Espetáculos",
+  "descricao": "Entrega audiovisual no espetáculo Disney Magia e Sinfonia, com estrutura de vídeo, áudio e operação técnica para o show.",
+  "capa": "/img/portfolio/disney-magia-1.webp",
+  "galeria": [
+    {
+      "imagem": "/img/portfolio/disney-magia-1.webp"
+    },
+    {
+      "imagem": "/img/portfolio/disney-magia-2.webp"
+    },
+    {
+      "imagem": "/img/portfolio/disney-magia-3.webp"
+    }
+  ],
+  "video": "",
+  "ordem": 4,
+  "destaque": true
+}

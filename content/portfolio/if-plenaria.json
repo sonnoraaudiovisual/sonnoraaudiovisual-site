@@ -1,0 +1,22 @@
+{
+  "titulo": "Instituto Federal – Plenária",
+  "subtitulo": "Evento institucional",
+  "local": "São Paulo (SP)",
+  "categoria": "Governo e institucional",
+  "descricao": "Projeção, sonorização e suporte técnico para a plenária do Instituto Federal.",
+  "capa": "/img/portfolio/if-plenaria-1.webp",
+  "galeria": [
+    {
+      "imagem": "/img/portfolio/if-plenaria-1.webp"
+    },
+    {
+      "imagem": "/img/portfolio/if-plenaria-2.webp"
+    },
+    {
+      "imagem": "/img/portfolio/if-plenaria-3.webp"
+    }
+  ],
+  "video": "",
+  "ordem": 10,
+  "destaque": false
+}

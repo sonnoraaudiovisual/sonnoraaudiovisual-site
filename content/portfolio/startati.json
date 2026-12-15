@@ -1,0 +1,16 @@
+{
+  "titulo": "Festival Startati",
+  "subtitulo": "Escola de Patinação",
+  "local": "",
+  "categoria": "Espetáculos",
+  "descricao": "Iluminação e audiovisual para o festival da escola de patinação Startati.",
+  "capa": "/img/portfolio/startati-1.webp",
+  "galeria": [
+    {
+      "imagem": "/img/portfolio/startati-1.webp"
+    }
+  ],
+  "video": "",
+  "ordem": 11,
+  "destaque": false
+}

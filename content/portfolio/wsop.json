@@ -1,0 +1,31 @@
+{
+  "titulo": "WSOP",
+  "subtitulo": "World Series of Poker",
+  "local": "Rio de Janeiro (RJ)",
+  "categoria": "Poker",
+  "descricao": "Fizemos parte das equipes do WSOP no Rio de Janeiro, com painéis de LED, telas, sonorização e operação técnica durante todo o evento.",
+  "capa": "/img/portfolio/wsop-1.webp",
+  "galeria": [
+    {
+      "imagem": "/img/portfolio/wsop-1.webp"
+    },
+    {
+      "imagem": "/img/portfolio/wsop-2.webp"
+    },
+    {
+      "imagem": "/img/portfolio/wsop-3.webp"
+    },
+    {
+      "imagem": "/img/portfolio/wsop-4.webp"
+    },
+    {
+      "imagem": "/img/portfolio/wsop-5.webp"
+    },
+    {
+      "imagem": "/img/portfolio/wsop-6.webp"
+    }
+  ],
+  "video": "",
+  "ordem": 2,
+  "destaque": true
+}

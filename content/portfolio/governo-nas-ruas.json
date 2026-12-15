@@ -1,0 +1,31 @@
+{
+  "titulo": "Governo nas Ruas",
+  "subtitulo": "Feira de Cidadania",
+  "local": "",
+  "categoria": "Governo e institucional",
+  "descricao": "Telas, sonorização, operação de vídeo e suporte técnico para a feira de cidadania Governo nas Ruas.",
+  "capa": "/img/portfolio/governo-nas-ruas-1.webp",
+  "galeria": [
+    {
+      "imagem": "/img/portfolio/governo-nas-ruas-1.webp"
+    },
+    {
+      "imagem": "/img/portfolio/governo-nas-ruas-2.webp"
+    },
+    {
+      "imagem": "/img/portfolio/governo-nas-ruas-3.webp"
+    },
+    {
+      "imagem": "/img/portfolio/governo-nas-ruas-4.webp"
+    },
+    {
+      "imagem": "/img/portfolio/governo-nas-ruas-5.webp"
+    },
+    {
+      "imagem": "/img/portfolio/governo-nas-ruas-6.webp"
+    }
+  ],
+  "video": "",
+  "ordem": 9,
+  "destaque": false
+}

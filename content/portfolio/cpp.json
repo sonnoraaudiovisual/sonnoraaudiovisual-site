@@ -1,0 +1,31 @@
+{
+  "titulo": "CPP",
+  "subtitulo": "Campeonato de Poker Paranaense",
+  "local": "Paraná",
+  "categoria": "Poker",
+  "descricao": "Estrutura audiovisual para o Campeonato de Poker Paranaense: painéis de LED, TVs para mesas, iluminação e operação técnica.",
+  "capa": "/img/portfolio/cpp-1.webp",
+  "galeria": [
+    {
+      "imagem": "/img/portfolio/cpp-1.webp"
+    },
+    {
+      "imagem": "/img/portfolio/cpp-2.webp"
+    },
+    {
+      "imagem": "/img/portfolio/cpp-3.webp"
+    },
+    {
+      "imagem": "/img/portfolio/cpp-4.webp"
+    },
+    {
+      "imagem": "/img/portfolio/cpp-5.webp"
+    },
+    {
+      "imagem": "/img/portfolio/cpp-6.webp"
+    }
+  ],
+  "video": "",
+  "ordem": 7,
+  "destaque": false
+}

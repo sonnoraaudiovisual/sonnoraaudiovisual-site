@@ -1,0 +1,16 @@
+{
+  "titulo": "Riot Games",
+  "subtitulo": "Feira de games",
+  "local": "",
+  "categoria": "Games",
+  "descricao": "Estivemos presentes em feiras de games com a Riot Games, com soluções audiovisuais para estandes e ativações.",
+  "capa": "/img/portfolio/riot-1.webp",
+  "galeria": [
+    {
+      "imagem": "/img/portfolio/riot-1.webp"
+    }
+  ],
+  "video": "",
+  "ordem": 6,
+  "destaque": true
+}
