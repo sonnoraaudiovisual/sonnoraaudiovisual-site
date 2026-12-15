@@ -14,5 +14,10 @@
     "not_found_handling": "404-page",
     "run_worker_first": ["/api/*"]
   },
+  "routes": [
+    { "pattern": "sonnoraaudiovisual.com.br", "custom_domain": true },
+    { "pattern": "www.sonnoraaudiovisual.com.br", "custom_domain": true }
+  ],
+  "workers_dev": true,
   "observability": { "enabled": true }
 }
