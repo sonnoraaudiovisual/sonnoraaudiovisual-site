@@ -3,6 +3,8 @@
   "name": "sonnoraaudiovisual-site",
   "main": "worker.js",
   "compatibility_date": "2025-06-01",
+  // mantém as variáveis criadas no painel da Cloudflare (GITHUB_CLIENT_ID) a cada publicação
+  "keep_vars": true,
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
