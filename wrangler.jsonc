@@ -5,6 +5,8 @@
   "compatibility_date": "2025-06-01",
   // mantém as variáveis criadas no painel da Cloudflare (GITHUB_CLIENT_ID) a cada publicação
   "keep_vars": true,
+  // Client ID do app OAuth "Painel Sonnora" (não é segredo). O GITHUB_CLIENT_SECRET fica como Secret na Cloudflare.
+  "vars": { "GITHUB_CLIENT_ID": "Ov23lifLhUSt8S88Zplu" },
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",

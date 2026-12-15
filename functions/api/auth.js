@@ -2,7 +2,7 @@
 // Variáveis necessárias no Cloudflare Pages: GITHUB_CLIENT_ID e GITHUB_CLIENT_SECRET.
 export async function onRequestGet({ request, env }) {
   if (!env.GITHUB_CLIENT_ID) {
-    return new Response('Configure a variável GITHUB_CLIENT_ID no Cloudflare Pages.', { status: 500 });
+    return new Response('Configure a variável GITHUB_CLIENT_ID na Cloudflare.', { status: 500 });
   }
   const url = new URL(request.url);
   const state = crypto.randomUUID();
